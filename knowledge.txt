@@ -1,0 +1,3 @@
+AI stands for Artificial Intelligence.
+FastAPI is a modern web framework for building APIs with Python.
+LLMs are Large Language Models used for generating human-like text.
